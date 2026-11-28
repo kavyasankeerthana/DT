@@ -1,0 +1,33 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f1f5f9;
+  color: #243047;
+  text-align: center;
+  margin: 0;
+  padding: 60px 20px;
+}
+
+main {
+  background-color: white;
+  max-width: 600px;
+  margin: auto;
+  padding: 40px;
+  border-radius: 15px;
+}
+
+h1 {
+  color: #536d9c;
+}
+
+a {
+  color: #ffffff;
+  background-color: #536d9c;
+  padding: 12px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+a:hover {
+  background-color: #354b75;
+}
